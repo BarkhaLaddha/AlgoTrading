@@ -1,0 +1,18 @@
+# Requirements for Vectorized Trading Simulator
+# These libraries provide significant performance improvements
+
+# Core optimization libraries
+vectorbt>=0.25.0          # High-performance backtesting and portfolio analytics
+pandas-ta>=0.3.14b        # Technical analysis indicators (vectorized)
+numba>=0.58.0             # JIT compilation for numerical functions
+
+# Performance libraries
+numpy>=1.21.0             # Already required, ensure recent version
+pandas>=1.3.0             # Already required, ensure recent version
+
+# Optional: Additional performance libraries
+bottleneck>=1.3.0         # Fast NumPy array functions
+numexpr>=2.8.0            # Fast numerical expression evaluator
+
+# Already in main requirements
+requests>=2.25.0          # For Telegram integration
